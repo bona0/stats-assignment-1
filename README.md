@@ -7,7 +7,7 @@
 
 ```bash
 pip install numpy scipy matplotlib
-python Assignment1_Python.py
+python "통입 실습과제 2.py"
 ```
 
 ## 결과
